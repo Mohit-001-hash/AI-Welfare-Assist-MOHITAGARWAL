@@ -7,6 +7,13 @@ import os
 app = Flask(__name__)
 CORS(app)
 
+@app.route("/")
+def home():
+    return {
+        "status": "AI Welfare Assist API running",
+        "schemes_loaded": len(ALL_SCHEMES)
+    }
+
 # ── Load ML model ─────────────────────────────────────────────────────────────
 model_path   = os.path.join(os.path.dirname(__file__), "model/poverty_model.pkl")
 encoder_path = os.path.join(os.path.dirname(__file__), "model/state_encoder.pkl")
