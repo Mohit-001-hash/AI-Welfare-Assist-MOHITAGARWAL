@@ -767,6 +767,14 @@ def get_schemes():
     return jsonify({"schemes": result, "level": level, "count": len(result)})
 
 
+
 if __name__ == "__main__":
     print(f"Starting AI Welfare Assist API — {len(ALL_SCHEMES)} schemes loaded")
-    app.run(debug=True, port=5000)
+
+    port = int(os.environ.get("PORT", 5000))
+
+    app.run(
+        host="0.0.0.0",
+        port=port,
+        debug=False
+    )
