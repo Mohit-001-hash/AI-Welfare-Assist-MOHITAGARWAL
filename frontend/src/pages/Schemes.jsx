@@ -39,7 +39,7 @@ export default function Schemes() {
     setLoading(true)
     setError('')
     setExpanded(null)
-    axios.get(`http://localhost:5000/api/schemes?level=${level}`)
+    axios.get(`https://ai-welfare-assist-3.onrender.com/api/schemes?level=${level}`)
       .then(res => { setSchemes(res.data.schemes || []); setLoading(false) })
       .catch(() => {
         setError('Could not load schemes. Make sure the backend is running on port 5000.')
