@@ -54,7 +54,7 @@ export default function Predict() {
     setError('')
     setResult(null)
     try {
-      const res = await axios.post('http://localhost:5000/api/predict', form)
+      const res = await axios.post('https://ai-welfare-assist-3.onrender.com/api/predict', form)
       if (res.data.status === 'success') {
         setResult(res.data)
         // smooth scroll to result
