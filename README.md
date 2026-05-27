@@ -17,6 +17,7 @@
 <br />
 
 🌐 **LIVE WEBSITE** — https://ai-welfare-assist-n6v8.vercel.app/
+Backend will take approx 2 min to start because I deploy it on Render and when we not using backend it goes in sleep mode.
 
 <br />
 
